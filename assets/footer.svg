@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="150" viewBox="0 0 1000 150" role="img" aria-label="Thanks for stopping by">
+  <defs>
+    <linearGradient id="w" x1="0" x2="1"><stop offset="0" stop-color="#22D3EE"/><stop offset=".5" stop-color="#A78BFA"/><stop offset="1" stop-color="#F472B6"/></linearGradient>
+  </defs>
+  <path fill="url(#w)" opacity=".18"><animate attributeName="d" dur="9s" repeatCount="indefinite"
+    values="M0 90 Q250 50 500 90 T1000 90 V150 H0Z;M0 90 Q250 130 500 90 T1000 90 V150 H0Z;M0 90 Q250 50 500 90 T1000 90 V150 H0Z"/></path>
+  <path fill="url(#w)" opacity=".35"><animate attributeName="d" dur="7s" repeatCount="indefinite"
+    values="M0 110 Q250 140 500 110 T1000 110 V150 H0Z;M0 110 Q250 80 500 110 T1000 110 V150 H0Z;M0 110 Q250 140 500 110 T1000 110 V150 H0Z"/></path>
+  <text x="500.0" y="44" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="800" fill="url(#w)">Let's build something great together.</text>
+  <text x="500.0" y="70" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Ubuntu Mono', Consolas, monospace" font-size="13" fill="#64748B">thanks for stopping by ✦</text>
+</svg>

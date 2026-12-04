@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="Career timeline from SDE intern to Software Engineer at Accenture">
+  <defs>
+    <linearGradient id="line" x1="60" x2="940" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#60A5FA"/><stop offset=".33" stop-color="#34D399"/><stop offset=".66" stop-color="#A78BFA"/><stop offset="1" stop-color="#F472B6"/></linearGradient>
+    <linearGradient id="spark" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <clipPath id="lc"><rect x="60" y="106" width="880" height="8" rx="4"/></clipPath>
+  </defs>
+  <style>
+  .up { opacity: 0; animation: up .8s cubic-bezier(.2,.8,.2,1) forwards; }
+  @keyframes up { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+  
+</style>
+  <rect x=".75" y=".75" width="998.5" height="298.5" rx="20" fill="#0B1120" stroke="#fff" stroke-opacity=".07"/>
+  <text x="40" y="38" font-family="'JetBrains Mono', 'Fira Code', 'Ubuntu Mono', Consolas, monospace" font-size="12" letter-spacing="2" fill="#475569">CAREER.LOG</text>
+  <rect x="60" y="108" width="880" height="4" rx="2" fill="url(#line)" opacity=".85"/>
+  <g clip-path="url(#lc)"><rect x="-120" y="106" width="120" height="8" fill="url(#spark)" opacity=".8">
+    <animate attributeName="x" from="-60" to="1000" dur="3.5s" repeatCount="indefinite"/></rect></g>
+  <g class="up" style="animation-delay:0.20s">
+    <text x="125" y="72" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Ubuntu Mono', Consolas, monospace" font-size="12" letter-spacing=".5" fill="#60A5FA">MAY–JUL 2023</text>
+    <circle cx="125" cy="110" r="11" fill="#0B0F1A" stroke="#60A5FA" stroke-width="2.5"/><circle cx="125" cy="110" r="5" fill="#60A5FA"/>
+    <text x="125" y="160" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#F8FAFC">SDE Intern</text>
+    <text x="125" y="184" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#60A5FA">NextSolutions</text>
+    <text x="125" y="212" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#94A3B8">Property24*7 on the MERN stack</text>
+    <text x="125" y="231" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#94A3B8">REST APIs + React front end</text>
+  </g><g class="up" style="animation-delay:0.40s">
+    <text x="375" y="72" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Ubuntu Mono', Consolas, monospace" font-size="12" letter-spacing=".5" fill="#34D399">JAN–JUL 2024</text>
+    <circle cx="375" cy="110" r="11" fill="#0B0F1A" stroke="#34D399" stroke-width="2.5"/><circle cx="375" cy="110" r="5" fill="#34D399"/>
+    <text x="375" y="160" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#F8FAFC">SWE Trainee</text>
+    <text x="375" y="184" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#34D399">Newgen Software</text>
+    <text x="375" y="212" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#94A3B8">Scheduler for Bank of The Bahamas</text>
+    <text x="375" y="231" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#94A3B8">+20% process efficiency</text>
+  </g><g class="up" style="animation-delay:0.60s">
+    <text x="625" y="72" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Ubuntu Mono', Consolas, monospace" font-size="12" letter-spacing=".5" fill="#A78BFA">JUL 2024–JUL 2026</text>
+    <circle cx="625" cy="110" r="11" fill="#0B0F1A" stroke="#A78BFA" stroke-width="2.5"/><circle cx="625" cy="110" r="5" fill="#A78BFA"/>
+    <text x="625" y="160" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#F8FAFC">Associate SWE</text>
+    <text x="625" y="184" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#A78BFA">Accenture · Varo Bank</text>
+    <text x="625" y="212" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#94A3B8">Plaid &amp; Pinwheel integrations</text>
+    <text x="625" y="231" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#94A3B8">Background account funding</text>
+  </g><g class="up" style="animation-delay:0.80s">
+    <text x="875" y="72" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Ubuntu Mono', Consolas, monospace" font-size="12" letter-spacing=".5" fill="#F472B6">AUG 2026–NOW</text>
+    <circle cx="875" cy="110" r="10" fill="none" stroke="#F472B6" stroke-width="2"><animate attributeName="r" values="10;24" dur="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0" dur="1.8s" repeatCount="indefinite"/></circle><circle cx="875" cy="110" r="11" fill="#0B0F1A" stroke="#F472B6" stroke-width="2.5"/><circle cx="875" cy="110" r="5" fill="#F472B6"/>
+    <text x="875" y="160" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#F8FAFC">Software Engineer</text>
+    <text x="875" y="184" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#F472B6">Accenture · Varo Bank</text>
+    <text x="875" y="212" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#94A3B8">GraphQL API layer, Kafka + SNS</text>
+    <text x="875" y="231" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#94A3B8">1M+ push notifications / month</text>
+  </g>
+  <text x="500.0" y="274" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#64748B">B.Tech, Information Technology <tspan fill="#334155">·</tspan> MITS Gwalior <tspan fill="#334155">·</tspan> CGPA 8.54 / 10</text>
+</svg>

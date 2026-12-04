@@ -1,79 +1,121 @@
-<a href="#"><img width="100%" height="auto" src="https://i.imgur.com/iXuL1HG.png" height="175px"/></a>
-
-<h1 align="center">Hi <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">, I'm Rahul</h1>
-<h3 align="center">I'm passionate in Full Stack Development.</h3>
-
-
-## 🙋‍♂️ About Me
-
-- 🔭 I’m currently working on **[Portfolio WebSite](https://portfolio-rahul-singh-gurjar.onrender.com/)**
-
-- 🌱 I’m currently learning **Data Structures and Algorithms.**
-
-- 👯 I’m looking to collaborate on **OpenSource Projects**
-
-- 📫 How to reach me **rahulsinghgurjar10000@gmail.com**
-
-
-## 🚀 Languages and Tools:
-
-<p align="left"> 
-    <!-- <a href="https://www.java.com" target="_blank"> <img src="https://img.icons8.com/color/48/000000/java-coffee-cup-logo.png"/> </a> -->
-    <a href="https://reactjs.org/" target="_blank"> <img src="https://img.icons8.com/color/48/000000/react-native.png"/> </a>
-    <!-- <a href="https://spring.io/projects/spring-boot" target="_blank"> <img src="https://img.icons8.com/color/48/000000/spring-logo.png"/> </a>  -->
-    <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://img.icons8.com/color/48/000000/javascript.png"/> </a> 
-    <a href="https://www.w3.org/html/" target="_blank"> <img src="https://img.icons8.com/color/48/000000/html-5.png"/> </a> 
-    <a href="https://www.w3schools.com/css/" target="_blank"> <img src="https://img.icons8.com/color/48/000000/css3.png"/> </a> 
-    <a href="https://getbootstrap.com" target="_blank"> <img src="https://img.icons8.com/color/48/000000/bootstrap.png"/> </a> 
-    <a href="https://www.python.org" target="_blank"> <img src="https://img.icons8.com/color/48/000000/python.png"/> </a> 
-    <a style="padding-right:8px;" href="https://nodejs.org" target="_blank"> <img src="https://img.icons8.com/color/48/000000/nodejs.png"/> </a> 
-    <a style="padding-right:8px;" href="https://www.mysql.com/" target="_blank"> <img src="https://img.icons8.com/fluent/50/000000/mysql-logo.png"/> </a>
-    <a href="https://www.mongodb.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="48" height="48"/> </a> 
-    <a href="https://firebase.google.com/" target="_blank"> <img src="https://img.icons8.com/color/48/000000/firebase.png"/> </a> 
-    <a href="https://postman.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="45" height="45"/> </a>   
-    <a href="https://git-scm.com/" target="_blank"> <img src="https://img.icons8.com/color/48/000000/git.png"/> </a> 
-    <!-- <a href="https://www.jenkins.io" target="_blank"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="48" height="48"/> </a>  -->
-    <a href="https://redux.js.org" target="_blank"> <img src="https://img.icons8.com/color/48/000000/redux.png"/> </a>
-    <a href="https://expressjs.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a>
+<p align="center">
+  <img src="./assets/hero.svg" width="100%" alt="Rahul Singh Gurjar — Full Stack Engineer"/>
 </p>
 
-<!-- [![React Badge](https://img.shields.io/badge/-React-61DBFB?style=for-the-badge&labelColor=black&logo=react&logoColor=61DBFB)](#)  [![Javascript Badge](https://img.shields.io/badge/-Javascript-F0DB4F?style=for-the-badge&labelColor=black&logo=javascript&logoColor=F0DB4F)](#) [![Typescript Badge](https://img.shields.io/badge/-Typescript-007acc?style=for-the-badge&labelColor=black&logo=typescript&logoColor=007acc)](#) [![Nodejs Badge](https://img.shields.io/badge/-Nodejs-3C873A?style=for-the-badge&labelColor=black&logo=node.js&logoColor=3C873A)](#) [![GraphQL Badge](https://img.shields.io/badge/-GraphQl-e535ab?style=for-the-badge&labelColor=black&logo=node.js&logoColor=e535ab)](#) -->
+<p align="center">
+  <a href="https://www.linkedin.com/in/rahul-singh-gurjar"><img src="https://img.shields.io/badge/LinkedIn-0B1120?style=for-the-badge&logo=linkedin&logoColor=22D3EE" alt="LinkedIn"/></a>
+  <a href="https://portfolio-rahul-singh-gurjar.onrender.com/"><img src="https://img.shields.io/badge/Portfolio-0B1120?style=for-the-badge&logo=googlechrome&logoColor=A78BFA" alt="Portfolio"/></a>
+  <a href="https://leetcode.com/u/rahul_9_8/"><img src="https://img.shields.io/badge/LeetCode-0B1120?style=for-the-badge&logo=leetcode&logoColor=FBBF24" alt="LeetCode"/></a>
+  <a href="mailto:reachrahulgurjar24@gmail.com"><img src="https://img.shields.io/badge/Email-0B1120?style=for-the-badge&logo=gmail&logoColor=F472B6" alt="Email"/></a>
+  <img src="https://komarev.com/ghpvc/?username=rahulsg98&style=for-the-badge&color=0B1120&label=VIEWS" alt="Profile views"/>
+</p>
+
 <br/>
 
 <p align="center">
-    <a href="https://github.com/rahulsg98/github-readme-streak-stats">
-        <img title="🔥 Get streak stats for your profile at git.io/streak-stats" alt="Rahul Singh Gurjar's streak" src="https://github-readme-streak-stats.herokuapp.com/?user=rahulsg98&theme=black-ice&hide_border=true&stroke=0000&background=060A0CD0"/>
-    </a>
+  <img src="./assets/terminal.svg" width="100%" alt="$ whoami — Rahul Singh Gurjar, Software Engineer at Accenture (client: Varo Bank)"/>
 </p>
 
-## 📊 My Github Stats
-
-  <br/>
-    <a href="https://github.com/rahulsg98/github-readme-stats"><img alt="Rahul Singh Gurjar's Github Stats" src="https://github-readme-stats.vercel.app/api?username=rahulsg98&show_icons=true&count_private=true&theme=react&hide_border=true&bg_color=0D1117" /></a>
-  <a href="https://github.com/rahulsg98/github-readme-stats"><img alt="Rahul Singh Gurjar's Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rahulsg98&langs_count=8&count_private=true&layout=compact&theme=react&hide_border=true&bg_color=0D1117" /></a>
-  <br/>
-  <b>Note:</b> Top languages is only a metric of the languages my public code consists of and doesn't reflect experience or skill level.
-
-
-<br/>
 <br/>
 
-<!-- <a href="https://github.com/rahulsg98/github-readme-activity-graph"><img alt="Rahul Singh Gurjar's Activity Graph" src="https://activity-graph.herokuapp.com/graph?username=rahulsg98&bg_color=0D1117&color=5BCDEC&line=5BCDEC&point=FFFFFF&hide_border=true" /></a> -->
+<img src="./assets/h-impact.svg" width="100%" alt="01 // Impact"/>
 
-<br/>
-<br/>
-
-## Connect with me:
-<p align="left">
-
-<a href = "https://www.linkedin.com/in/rahul-singh-gurjar-1723a9201/"><img src="https://img.icons8.com/fluent/48/000000/linkedin.png"/></a>
-<a href = "https://twitter.com/RahulSi19439712"><img src="https://img.icons8.com/fluent/48/000000/twitter.png"/></a>
-<a href = "https://www.instagram.com/rahulsinghgurjar98/"><img src="https://img.icons8.com/fluent/48/000000/instagram-new.png"/></a>
-
+<p align="center">
+  <img src="./assets/impact.svg" width="100%" alt="50K+ customers · 1M+ notifications/month · 150+ merge requests · 30% less over-fetching"/>
 </p>
-<!-- 
-## ❤ Views and Followers
-<a href="https://github.com/Meghna-DAS/github-profile-views-counter">
-    <img src="https://komarev.com/ghpvc/?username=rahulsg98">
-</a>
-<a href="https://github.com/rahulsg98?tab=followers"><img src="https://img.shields.io/github/followers/rahulsg98?label=Followers&style=social" alt="GitHub Badge"></a> -->
+
+> Building a US digital bank's mobile banking platform end to end at **Accenture**: Spring Boot + GraphQL services, a Kafka → AWS SNS push pipeline, Plaid & Pinwheel integrations and React Native features, shipped behind Statsig flags.
+
+<br/>
+
+<img src="./assets/h-projects.svg" width="100%" alt="02 // Featured builds"/>
+
+<p align="center">
+  <a href="https://github.com/rahulsg98/Interview-Gym"><img src="./assets/card-interview-gym.svg" width="49%" alt="Interview Gym"/></a>
+  <a href="https://chromewebstore.google.com/detail/studygate-%E2%80%93-study-mode-fo/chihjbpndanacbooackoljoaipakhhep"><img src="./assets/card-studygate.svg" width="49%" alt="StudyGate"/></a>
+  <a href="https://tour-pulse.vercel.app/"><img src="./assets/card-tourpulse.svg" width="49%" alt="TourPulse"/></a>
+  <a href="https://github.com/rahulsg98/TrendFeed"><img src="./assets/card-trendfeed.svg" width="49%" alt="TrendFeed"/></a>
+</p>
+
+<p align="center">
+  <sub>Try <a href="https://interview-gym-l50p.onrender.com/">Interview Gym in the browser</a> · more builds: <a href="https://github.com/rahulsg98/Librify">Librify</a> · <a href="https://github.com/rahulsg98/IntelliNewsAIApp">IntelliNewsAI</a> · <a href="https://github.com/rahulsg98/prod-spot-frontend">ProdSpot</a> · <a href="https://github.com/rahulsg98/Pocket-Notes">Pocket Notes</a></sub>
+</p>
+
+<br/>
+
+<img src="./assets/h-stack.svg" width="100%" alt="03 // Tech stack"/>
+
+<table align="center">
+  <tr>
+    <td align="center" width="160"><sub><b>FRONTEND &amp; MOBILE</b></sub></td>
+    <td><img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,redux,tailwind,materialui,html,css&theme=dark" alt="Frontend"/></td>
+  </tr>
+  <tr>
+    <td align="center"><sub><b>BACKEND &amp; APIs</b></sub></td>
+    <td><img src="https://skillicons.dev/icons?i=java,spring,graphql,kafka,nodejs,express,kotlin,python,cpp&theme=dark" alt="Backend"/></td>
+  </tr>
+  <tr>
+    <td align="center"><sub><b>CLOUD, DATA &amp; TOOLS</b></sub></td>
+    <td><img src="https://skillicons.dev/icons?i=aws,mysql,mongodb,prisma,sqlite,git,gitlab,githubactions,postman&theme=dark" alt="Cloud and tools"/></td>
+  </tr>
+  <tr>
+    <td align="center"><sub><b>ALSO</b></sub></td>
+    <td>
+      <img src="https://img.shields.io/badge/gRPC-0B1120?style=flat-square&logo=grpc&logoColor=22D3EE"/>
+      <img src="https://img.shields.io/badge/Apollo-0B1120?style=flat-square&logo=apollographql&logoColor=A78BFA"/>
+      <img src="https://img.shields.io/badge/Grafana-0B1120?style=flat-square&logo=grafana&logoColor=FBBF24"/>
+      <img src="https://img.shields.io/badge/Jest-0B1120?style=flat-square&logo=jest&logoColor=F472B6"/>
+      <img src="https://img.shields.io/badge/Vitest-0B1120?style=flat-square&logo=vitest&logoColor=34D399"/>
+      <img src="https://img.shields.io/badge/Statsig-0B1120?style=flat-square&logoColor=60A5FA"/>
+      <img src="https://img.shields.io/badge/Segment-0B1120?style=flat-square&logo=segment&logoColor=34D399"/>
+      <img src="https://img.shields.io/badge/ONNX_Runtime-0B1120?style=flat-square&logo=onnx&logoColor=60A5FA"/>
+      <img src="https://img.shields.io/badge/Claude_Agents-0B1120?style=flat-square&logo=anthropic&logoColor=F472B6"/>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<img src="./assets/h-journey.svg" width="100%" alt="04 // Journey"/>
+
+<p align="center">
+  <img src="./assets/timeline.svg" width="100%" alt="NextSolutions (2023) → Newgen Software (2024) → Accenture Associate SWE (2024–2026) → Accenture Software Engineer (2026–now)"/>
+</p>
+
+<br/>
+
+<img src="./assets/h-wins.svg" width="100%" alt="05 // Wins"/>
+
+<p align="center">
+  <img src="./assets/achievements.svg" width="100%" alt="CodeChef SnackDown top 2% · 1000+ DSA problems · Hacktoberfest 2021 and 2022"/>
+</p>
+
+<br/>
+
+<img src="./assets/h-stats.svg" width="100%" alt="06 // GitHub pulse"/>
+
+<p align="center">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rahulsg98&theme=tokyonight" alt="Profile details"/>
+</p>
+
+<p align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rahulsg98&theme=tokyonight" alt="GitHub stats"/>
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=rahulsg98&theme=tokyonight" alt="Most commit language"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=rahulsg98&theme=tokyonight&hide_border=true&background=1A1B27" alt="GitHub streak"/>
+</p>
+
+<!-- Contribution snake: generated daily by .github/workflows/snake.yml into the `output` branch -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rahulsg98/rahulsg98/output/github-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rahulsg98/rahulsg98/output/github-snake.svg"/>
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/rahulsg98/rahulsg98/output/github-snake-dark.svg"/>
+  </picture>
+</p>
+
+<p align="center">
+  <img src="./assets/footer.svg" width="100%" alt="Let's build something great together."/>
+</p>

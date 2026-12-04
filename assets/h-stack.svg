@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="64" viewBox="0 0 1000 64" role="img" aria-label="Tech stack">
+  <defs>
+    <linearGradient id="t" x1="0" x2="1"><stop offset="0" stop-color="#22D3EE"/><stop offset=".5" stop-color="#A78BFA"/><stop offset="1" stop-color="#F472B6"/></linearGradient>
+    <linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#A78BFA" stop-opacity=".6"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/></linearGradient>
+  </defs>
+  <text x="2" y="40" font-family="'JetBrains Mono', 'Fira Code', 'Ubuntu Mono', Consolas, monospace" font-size="15" fill="#64748B">03<tspan fill="#334155"> //</tspan></text>
+  <text x="62" y="41" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="800" fill="url(#t)">Tech stack</text>
+  <rect x="236" y="31" width="764" height="2" fill="url(#fade)">
+    <animate attributeName="opacity" values=".4;1;.4" dur="3s" repeatCount="indefinite"/></rect>
+</svg>

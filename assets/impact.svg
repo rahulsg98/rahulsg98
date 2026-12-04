@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="170" viewBox="0 0 1000 170" role="img" aria-label="Impact: 50K+ customers, 1M+ notifications per month, 150+ merge requests, 30% less over-fetching">
+  <defs><linearGradient id="g0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#60A5FA"/></linearGradient><radialGradient id="h0" cx=".5" cy="0" r="1"><stop offset="0" stop-color="#22D3EE" stop-opacity=".22"/><stop offset=".7" stop-color="#22D3EE" stop-opacity="0"/></radialGradient><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A78BFA"/><stop offset="1" stop-color="#F472B6"/></linearGradient><radialGradient id="h1" cx=".5" cy="0" r="1"><stop offset="0" stop-color="#A78BFA" stop-opacity=".22"/><stop offset=".7" stop-color="#A78BFA" stop-opacity="0"/></radialGradient><linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F472B6"/><stop offset="1" stop-color="#FBBF24"/></linearGradient><radialGradient id="h2" cx=".5" cy="0" r="1"><stop offset="0" stop-color="#F472B6" stop-opacity=".22"/><stop offset=".7" stop-color="#F472B6" stop-opacity="0"/></radialGradient><linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FBBF24"/><stop offset="1" stop-color="#34D399"/></linearGradient><radialGradient id="h3" cx=".5" cy="0" r="1"><stop offset="0" stop-color="#FBBF24" stop-opacity=".22"/><stop offset=".7" stop-color="#FBBF24" stop-opacity="0"/></radialGradient></defs>
+  <style>
+  .up { opacity: 0; animation: up .8s cubic-bezier(.2,.8,.2,1) forwards; }
+  @keyframes up { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+  
+</style>
+  <g class="up" style="animation-delay:0.00s">
+    <rect x="0.75" y=".75" width="230.5" height="168.5" rx="18" fill="#0B1120"/>
+    <rect x="0.75" y=".75" width="230.5" height="168.5" rx="18" fill="url(#h0)"/>
+    <rect x="0.75" y=".75" width="230.5" height="168.5" rx="18" fill="none" stroke="url(#g0)" stroke-opacity=".55" stroke-width="1.5"/>
+    <text x="116.0" y="82" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="48" font-weight="800" fill="url(#g0)">50K+</text>
+    <text x="116.0" y="116" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#CBD5E1">customers use features</text>
+    <text x="116.0" y="136" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#64748B">I shipped</text>
+  </g><g class="up" style="animation-delay:0.15s">
+    <rect x="256.75" y=".75" width="230.5" height="168.5" rx="18" fill="#0B1120"/>
+    <rect x="256.75" y=".75" width="230.5" height="168.5" rx="18" fill="url(#h1)"/>
+    <rect x="256.75" y=".75" width="230.5" height="168.5" rx="18" fill="none" stroke="url(#g1)" stroke-opacity=".55" stroke-width="1.5"/>
+    <text x="372.0" y="82" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="48" font-weight="800" fill="url(#g1)">1M+</text>
+    <text x="372.0" y="116" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#CBD5E1">push notifications</text>
+    <text x="372.0" y="136" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#64748B">delivered every month</text>
+  </g><g class="up" style="animation-delay:0.30s">
+    <rect x="512.75" y=".75" width="230.5" height="168.5" rx="18" fill="#0B1120"/>
+    <rect x="512.75" y=".75" width="230.5" height="168.5" rx="18" fill="url(#h2)"/>
+    <rect x="512.75" y=".75" width="230.5" height="168.5" rx="18" fill="none" stroke="url(#g2)" stroke-opacity=".55" stroke-width="1.5"/>
+    <text x="628.0" y="82" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="48" font-weight="800" fill="url(#g2)">150+</text>
+    <text x="628.0" y="116" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#CBD5E1">merge requests</text>
+    <text x="628.0" y="136" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#64748B">through strict review</text>
+  </g><g class="up" style="animation-delay:0.45s">
+    <rect x="768.75" y=".75" width="230.5" height="168.5" rx="18" fill="#0B1120"/>
+    <rect x="768.75" y=".75" width="230.5" height="168.5" rx="18" fill="url(#h3)"/>
+    <rect x="768.75" y=".75" width="230.5" height="168.5" rx="18" fill="none" stroke="url(#g3)" stroke-opacity=".55" stroke-width="1.5"/>
+    <text x="884.0" y="82" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="48" font-weight="800" fill="url(#g3)">30%</text>
+    <text x="884.0" y="116" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#CBD5E1">less GraphQL</text>
+    <text x="884.0" y="136" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#64748B">over-fetching</text>
+  </g>
+</svg>
